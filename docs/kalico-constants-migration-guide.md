@@ -79,7 +79,7 @@ Hotend files, extruder files, and motor TMC config files keep their values hardc
 ```
 custom/hotends/chube-air.cfg    ← swap to dragon-hf.cfg
 custom/extruders/sherpa_mini.cfg ← swap to galileo-2.cfg
-custom/steppers/motors/ldo/tmc5160/42STH48-2804AH.cfg ← swap to different motor
+custom/steppers/motors/ldo/tmc5160/42STH48-2504AH.cfg ← swap to different motor
 ```
 
 Each profile is self-contained with all values needed for that component. The ONLY exception is `filament_diameter` which comes from `${constants.filament_diameter}` since it's a build-level choice, not a hotend property.
@@ -459,7 +459,7 @@ custom/
 │   │   └── sensorless-homing-y.cfg  # uses ${constants.sensorless_y_*}
 │   └── z-tilt.cfg                   # uses ${constants.mesh_tilt_speed}
 ├── steppers/motors/                  # SWAPPABLE — motor TMC profiles
-│   ├── ldo/tmc5160/42STH48-2804AH.cfg  # x source, x1/y/y1 cross-ref
+│   ├── ldo/tmc5160/42STH48-2504AH.cfg  # x source, x1/y/y1 cross-ref
 │   ├── ldo/tmc2209/42STH48-2504AC.cfg  # z source, z1/z2 cross-ref
 │   └── moons/.../24v-0.85a-e.cfg        # single section, hardcoded
 ├── extruders/                        # SWAPPABLE — extruder profiles
